@@ -6,6 +6,8 @@ The [iDigBio API Hackathon](https://www.idigbio.org/content/call-participation-h
 The command center of the hackathon serves as the main location for all participants to submit their ideas (thorough the issues tracker), coordinate the teams, develop projects, get access to all logistical information and publish outcomes of the hackathon.
 
 List of important links to follow:
+* [Call for participation](https://www.idigbio.org/content/call-participation-hackathon-idigbio-apisservices-and-interoperability-0)
+* [Online application for the hackathon](https://ufl.qualtrics.com/SE/?SID=SV_6Wr1womZuY7O5o1) - Deadline Feb 28, 2015
 * [Share your ideas](https://github.com/idigbio-api-hackathon/HackathonCentral/issues)
 * List of participants (to appear after March 9th)
 * Logistics (details to appear in April)
