@@ -9,7 +9,7 @@ List of important links to follow:
 * [Call for participation](https://www.idigbio.org/content/call-participation-hackathon-idigbio-apisservices-and-interoperability-0)
 * [Online application for the hackathon](https://ufl.qualtrics.com/SE/?SID=SV_6Wr1womZuY7O5o1) - Deadline Feb 28, 2015
 * [Share your ideas](https://github.com/idigbio-api-hackathon/HackathonCentral/issues)
-* [List of participants]
+* [List of participants](List-of-Participants)
 * Logistics (details to appear in April)
 * [Hackathon Agenda]
 * Documentation and Software Resources:
