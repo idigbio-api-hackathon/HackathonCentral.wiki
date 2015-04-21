@@ -1,5 +1,5 @@
 | Name | Institution | Goals/Interests |
-| --- | --- |  |
+| ---- | ----------- | --------------- |
 | [Aimee Stewart](https://github.com/zzeppozz) | U. of Kansas Biodiversity Institute | Integrate iDigBio as a data source into the QGIS Lifemapper plugin. |
 | [Alex Thompson](https://github.com/godfoder) | UF-ACIS/iDigBio | Integration with other projects and advanced API needs |
 | [Andrea Matsunaga](https://github.com/ammatsun) | UF-ACIS/iDigBio | Integration with other research projects |
