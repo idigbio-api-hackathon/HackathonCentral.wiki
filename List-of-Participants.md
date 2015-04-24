@@ -1,7 +1,7 @@
-| Name | Institution | Goals/Interests |
-| ---- | ----------- | --------------- |
-| [Aimee Stewart](https://github.com/zzeppozz) | U. of Kansas Biodiversity Institute | Integrate iDigBio as a data source into the QGIS Lifemapper plugin. |
-| [Alex Thompson](https://github.com/godfoder) | UF-ACIS/iDigBio | Integration with other projects and advanced API needs |
+| Name | Institution | Goals/Interests | Team |
+| ---- | ----------- | --------------- | ---- |
+| [Aimee Stewart](https://github.com/zzeppozz) | U. of Kansas Biodiversity Institute | Integrate iDigBio as a data source into the QGIS Lifemapper plugin. | I |
+| [Alex Thompson](https://github.com/godfoder) | UF-ACIS/iDigBio | Integration with other projects and advanced API needs | I |
 | [Andrea Matsunaga](https://github.com/ammatsun) | UF-ACIS/iDigBio | Integration with other research projects |
 | [Ben Anhalt](https://github.com/specify) | U. of Kansas | Leveraging iDigBio APIs to enable direct ingestion (Specify -> iDigBio) of specimen data |
 | [Benjamin Brandt](https://github.com/bbrandt2) | Arizona State U. | Integration of iDigBio tools into Symbiota |
@@ -18,7 +18,7 @@
 | [Joel Ramirez](https://github.com/jlramirez) | The New York Botanical Garden | Making use of iDigBio data to study species interaction |
 | Jon Lauters | Contact Developer |  |
 | [Jordan Biserkov](https://github.com/Biserkov) | N/A |  |
-| José Fortes | UF-ACIS/iDigBio | Oversee hackathon |
+| José Fortes | UF-ACIS/iDigBio | Hackathon cheerleader |
 | [Kevin Love](https://github.com/kevinlove) | iDigBio |  |
 | [Matt Collins](https://github.com/mjcollin) | UF-ACIS/iDigBio | iDigBio R client library |
 | [Matthew Clapham](https://github.com/mclapham) | UC Santa Cruz |  |
@@ -32,3 +32,9 @@
 | [Scott Chamberlain](https://github.com/sckott) | rOpenSci/UC Berkeley |  |
 | Shaun Mahmood | AMNH |  |
 | [Tianhong Song](https://github.com/swanskysong) | U. of California, Davis |  |
+
+Teams:
+I = Integration
+V = Visualization
+M = Media ingestion
+R = Research Use Cases Using R
