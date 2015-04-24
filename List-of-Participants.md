@@ -6,7 +6,7 @@
 | [Ben Anhalt](https://github.com/specify) | U. of Kansas | Leveraging iDigBio APIs to enable direct ingestion (Specify -> iDigBio) of specimen data |
 | [Benjamin Brandt](https://github.com/bbrandt2) | Arizona State U. | Integration of iDigBio tools into Symbiota |
 | [Brian Franzone](https://github.com/Bouteloua) | Harvard U. Herbaria | Make use of iDigBio specimen data in my climate retrieval library |
-| Caitlin Chapman | Northern Arizona U. | Making use of iDigBio data in species distribution modeling tools |
+| [Caitlin Chapman](https://github.com/CatChapman) | Northern Arizona U. | Making use of iDigBio data in species distribution modeling tools |
 | [Charlotte Germain-Aubrey](https://github.com/charlottegermain) | FLMNH | Implement the possibility to download the data from the iDigBio portal in CSV format |
 | Chris Neefus | U. of New Hampshire |  |
 | [Dan Stoner](https://github.com/danstoner) | UF-ACIS/iDigBio | Image ingestion API use cases |
