@@ -5,7 +5,7 @@ Tentative.
 | 8:30am - 9:45am | Welcome and introductions |
 | 9:45am - 10:00am | |
 | 10:00am - 10:15am | Morning coffee break |
-| 10:15am - 11:15am | Team goals setting: Pitch your idea, choose how that will be accomplished, choose your partner within the group |
+| 10:15am - 11:15am | Team goals setting:<br/>Pitch your idea, set your goal, choose a partner within the group |
 | 11:15am - 12:00am | Report on team goals |
 | 12:00 - 1:00pm | Lunch provided |
 | 1:00pm - 3:00pm | Start Coding |
@@ -27,5 +27,5 @@ Tentative.
 | 12:00 - 1:00pm | Lunch provided |
 | 1:00pm - 3:00pm | Final product report (30 min per team) |
 | 3:00-3:15pm | Afternoon Break |
-| 3:15pm - 5:00pm | Test someone's code, talk to other teams, write blogs, make sure code has been committed |
+| 3:15pm - 5:00pm | Try someone else's code, talk to other teams, write blogs, make sure code has been committed |
 
