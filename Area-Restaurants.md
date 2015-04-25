@@ -1,4 +1,4 @@
-### Area Restaurants (Walking Distance from the Holiday Inn):
+#### Area Restaurants (Walking Distance from the Holiday Inn):
 
 | Restaurant | Type | Location |
 | ---------- | ---- | -------- |
