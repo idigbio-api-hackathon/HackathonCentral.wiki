@@ -18,20 +18,20 @@
 | [Joel Ramirez](https://github.com/jlramirez) | The New York Botanical Garden | Making use of iDigBio data to study species interactions | R |
 | [Jon Lauters](https://github.com/jlauters) | Contact Developer | Tracking changes in specimen data and displaying differences | V |
 | [Jordan Biserkov](https://github.com/Biserkov) | N/A | Integration of iDigBio and Global Names | I |
-| José Fortes | UF-ACIS/iDigBio | Hackathon cheerleader |
+| José Fortes | UF-ACIS/iDigBio | Hackathon cheerleader | IVMR |
 | [Kevin Love](https://github.com/kevinlove) | iDigBio |  |
 | [Matt Collins](https://github.com/mjcollin) | UF-ACIS/iDigBio | iDigBio R client library |
-| [Matthew Clapham](https://github.com/mclapham) | UC Santa Cruz |  |
-| [Mike Trizna](https://github.com/miketrizna) | Smithsonian |  |
-| [Nelson Rios](https://github.com/ichthyocoder) | Tulane U. | Locality service that takes georeferenced data from iDigBio into GEOLocate |
-| [Renato Figueiredo](https://github.com/renatof) | UF-ACIS/iDigBio | Image ingestion appliance use cases |
-| Richard Pyle | Bishop Museum |  |
-| [Robert Bruhn](https://github.com/rbruhn) | Florida State U. |  |
-| Ronny M. Leder | FLMNH |  |
-| [Scott Bates](thebateslab) | U. of Minnesota |  |
-| [Scott Chamberlain](https://github.com/sckott) | rOpenSci/UC Berkeley |  |
-| Shaun Mahmood | AMNH |  |
-| [Tianhong Song](https://github.com/swanskysong) | U. of California, Davis |  |
+| [Matthew Clapham](https://github.com/mclapham) | UC Santa Cruz | Link Paleobiology Database and own species webapp with iDigBio | I |
+| [Mike Trizna](https://github.com/miketrizna) | Smithsonian | Link iDigBio publishers information with GRBio | V |
+| [Nelson Rios](https://github.com/ichthyocoder) | Tulane U. | Locality service that takes georeferenced data from iDigBio into GEOLocate | I |
+| [Renato Figueiredo](https://github.com/renatof) | UF-ACIS/iDigBio | Image ingestion appliance use cases | M |
+| Richard Pyle | Bishop Museum | Cross-link taxon names and associated literature data within iDigBio to the Global Names Architecture | V |
+| [Robert Bruhn](https://github.com/rbruhn) | Florida State U. | Ingest images into iDigBio and retrieve query its metadata | M |
+| Ronny M. Leder | FLMNH | Morphometrics analysis | I |
+| [Scott Bates](thebateslab) | U. of Minnesota | Query MaCC and MiCC data in iDigBio to find taxonomic names in need of updates | I |
+| [Scott Chamberlain](https://github.com/sckott) | rOpenSci/UC Berkeley | Develop Ruby client, improve and integrate iDigBio R package with others |
+| Shaun Mahmood | AMNH | 3D image ingestion into iDigBio for AMNH data in iDigBio | M |
+| [Tianhong Song](https://github.com/swanskysong) | U. of California, Davis | Integration the Kurator framework for data quality improvements and annotations | I |
 
 Teams:
 * I = Integration
