@@ -31,11 +31,17 @@ A block of rooms have been reserved for Hackathon participants, and participant 
 
 Check in at the hackathon location: please plan to arrive at 8:00am to enable a prompt start time at 8:30 am.   Name badges and wireless access information will be distributed during check-in. Look at [Hackathon Agenda](Hackathon-Agenda) for more details of the hackathon.
 
+### Meals and Other  Related Activities:
+Lunch and snacks will be provided during the Hackathon; vegetarian options will be available. Breakfasts and dinners will be “on your own”, a per diem will be reimbursed for all meals not included as hackathon functions. Piesano is located within the Holiday Inn University Center, in addition there are a number of [other restaurants within the immediate vicinity of the hotel and the hackathon location](Area-Restaurants).
+
+### Technology
+Please bring a wireless-enabled laptop to the workshop. You must have administrative
+privileges on your laptop so that any needed software installs are possible. We will be using [GitHub](https://github.com/idigbio-api-hackathon/HackathonCentral) to
+track all hackathon materials. All presentations, reports and especially code are archived for future referral, and to allow participants to follow along and share information during the hackathon. For some of these activities, you will need to have GitHub client in your system (e.g., [for Macs](https://mac.github.com/) and [for Windows](https://windows.github.com/). We will also be using collaborative notes documents, with links
+available through the wiki to “pool” their notes and comments for richer reading, and to record questions left unanswered that can be posed to developers and hackathon staff. This has turned out to be a great way for all of us to benefit from everyone else’s perceptions and highlights. If you have relevant materials, protocols, links, papers, or other documentation, please feel free to post them to the Wiki yourself.
+
 ### Contact for Questions or Problems :
 
 If you encounter logistical issues prior to or upon your arrival in Gainesville and require assistance, we encourage you to contact Project Assistant Cathy Bester at 352-294-1949 (office) or the Hackathon organizer Andréa Matsunaga at 352-846-2466 (office). 
-
-### Meals and Other  Related Activities:
-Lunch and snacks will be provided during the Hackathon; vegetarian options will be available. Breakfasts and dinners will be “on your own”, a per diem will be reimbursed for all meals not included as hackathon functions. Piesano is located within the Holiday Inn University Center, in addition there are a number of [other restaurants within the immediate vicinity of the hotel and the hackathon location](Area-Restaurants).
 
 [Word version of this information](https://www.idigbio.org/sites/default/files/workshop-images/ApiHackathon2015/logistics_am.doc)
