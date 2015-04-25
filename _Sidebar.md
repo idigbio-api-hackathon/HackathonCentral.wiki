@@ -1,1 +1,2 @@
 [![iDigBio](https://www.idigbio.org/sites/default/files/idigbio_logo_0.png)](https://www.idigbio.org)
+[![iDigBio](https://www.idigbio.org/sites/default/files/workshop-images/ApiHackathon2015/logoSmall.png)](https://github.com/idigbio-api-hackathon/HackathonCentral)
