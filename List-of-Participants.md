@@ -18,7 +18,7 @@
 | [Joel Ramirez](https://github.com/jlramirez) | The New York Botanical Garden | Making use of iDigBio data to study species interactions | R |
 | [Jon Lauters](https://github.com/jlauters) | Contact Developer | Tracking changes in specimen data and displaying differences | V |
 | [Jordan Biserkov](https://github.com/Biserkov)* | N/A | Integration of iDigBio and Global Names | I |
-| José Fortes | UF-ACIS/iDigBio | Hackathon cheerleader | IVMR |
+| [José Fortes](https://github.com/proffortes) | UF-ACIS/iDigBio | Hackathon cheerleader | IVMR |
 | [Kevin Love](https://github.com/kevinlove) | iDigBio |  |
 | [Matt Collins](https://github.com/mjcollin) | UF-ACIS/iDigBio | iDigBio R client library |
 | [Matthew Clapham](https://github.com/mclapham)* | UC Santa Cruz | Link Paleobiology Database and own species webapp with iDigBio | I |
