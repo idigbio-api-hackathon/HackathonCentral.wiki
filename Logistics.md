@@ -1,6 +1,6 @@
 ### Where and when
 
-**Dates**: Wednesday, June 3 (8:30am) to Friday, June 5, 2015 (5:00pm) |
+**Dates**: Wednesday, June 3 (8:30am) to Friday, June 5, 2015 (5:00pm)
 
 **Hackathon Location**: [105 Classroom Building](http://m.ufl.edu/map/detail?feed=8513365e38&group=campus&featureindex=0&category=8513365e38) at the University of Florida<br/>Address: 105 NW 16th Street, Gainesville, FL 32603 (3rd Floor, Main Conference Room) |
 
