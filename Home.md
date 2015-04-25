@@ -19,7 +19,26 @@ List of important links to follow:
     * [iDigBio API Documentation](https://www.idigbio.org/wiki/index.php/IDigBio_API)
     * [R library to access iDigBio](https://www.idigbio.org/wiki/index.php/IDigBio_API#Client_Libraries)
     * [Python library to access iDigBio](https://www.idigbio.org/wiki/index.php/IDigBio_API#Client_Libraries)
-* Hackathon Pre-Meeting (April 28, 2015 - 1pm EDT) presentations:
+* Pre-Hackathon Webinar (April 28, 2015 - 1pm EDT) presentations:
     * Meeting via AdobeConnect: [http://idigbio.adobeconnect.com/it](http://idigbio.adobeconnect.com/it)
-* Outcomes
-
+    * Introduction
+    * Search, Spatial Mapping, and Summary APIs
+    * Examples of iDigBio API uses
+    * General hackathon resources and process
+* Hackathon:
+    * Team I: 
+        * Shared Notes
+        * Interim report
+        * Final report
+    * Team V:
+        * Shared Notes
+        * Interim report
+        * Final report
+    * Team M:
+        * Shared Notes
+        * Interim report
+        * Final report
+    * Team R:
+        * Shared Notes
+        * Interim report
+        * Final report
