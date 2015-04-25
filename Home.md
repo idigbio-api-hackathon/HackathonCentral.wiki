@@ -11,8 +11,8 @@ List of important links to follow:
 * [Share your ideas](https://github.com/idigbio-api-hackathon/HackathonCentral/issues)
 * [List of participants](List-of-Participants)
 * [Area Restaurants](Area-Restaurants)
-* Logistics (details to appear in April)
-* [Hackathon Agenda]
+* [Logistics](Logistics)
+* [Hackathon Agenda](Hackathon-Agenda)
 * Documentation and Software Resources:
     * [iDigBio API Documentation](https://www.idigbio.org/wiki/index.php/IDigBio_API)
     * [R library to access iDigBio](https://www.idigbio.org/wiki/index.php/IDigBio_API#Client_Libraries)
