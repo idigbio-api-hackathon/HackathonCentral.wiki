@@ -27,7 +27,7 @@
 | [Renato Figueiredo](https://github.com/renatof) | UF-ACIS/iDigBio | Image ingestion appliance use cases | M |
 | Richard Pyle* | Bishop Museum | Cross-link taxon names and associated literature data within iDigBio to the Global Names Architecture | V |
 | [Robert Bruhn](https://github.com/rbruhn) | Florida State U. | Ingest images into iDigBio and retrieve query its metadata | M |
-| Ronny M. Leder | FLMNH | Morphometrics analysis | I |
+| [Ronny M. Leder](https://github.com/ronnymaikleder) | FLMNH | Morphometrics analysis | I |
 | [Scott Bates](thebateslab) | U. of Minnesota | Query MaCC and MiCC data in iDigBio to find taxonomic names in need of updates | I |
 | [Scott Chamberlain](https://github.com/sckott) | rOpenSci/UC Berkeley | Develop Ruby client, improve and integrate iDigBio R package with others | R |
 | Shaun Mahmood | AMNH | 3D image ingestion into iDigBio for AMNH data in iDigBio | M |
