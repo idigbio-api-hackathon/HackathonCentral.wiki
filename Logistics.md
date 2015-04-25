@@ -2,7 +2,7 @@
 
 **Dates**: Wednesday, June 3 (8:30am) to Friday, June 5, 2015 (5:00pm)
 
-**Hackathon Location**: [105 Classroom Building](http://m.ufl.edu/map/detail?feed=8513365e38&group=campus&featureindex=0&category=8513365e38) at the University of Florida<br/>Address: 105 NW 16th Street, Gainesville, FL 32603 (3rd Floor, Main Conference Room) |
+**Hackathon Location**: [105 Classroom Building](http://m.ufl.edu/map/detail?feed=8513365e38&group=campus&featureindex=0&category=8513365e38) at the University of Florida<br/>Address: 105 NW 16th Street, Gainesville, FL 32603 (3rd Floor, Main Conference Room)
 
 **Hotel**: Holiday Inn University Center<br/>Address: 1250 W. University Avenue<br/>Gainesville, Florida 32601<br/>Hotel Phone Number: 352-376-1661
 
@@ -19,7 +19,7 @@ The Holiday Inn will provide shuttle service from the Gainesville airport to the
 
 If the shuttle is unavailable, Bestway Cab is a local taxi service and they may be reached at 352-367-8222. Retain taxi receipts for reimbursement.
 
-### Shuttle to the Gainesville Airport: 
+### Shuttle to the Gainesville Airport (GNV): 
 
 During your stay at the Holiday lnn University Center, schedule the shuttle for your return to the airport at the front desk.
 
