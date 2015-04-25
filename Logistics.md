@@ -37,3 +37,5 @@ If you encounter logistical issues prior to or upon your arrival in Gainesville 
 
 ### Meals and Other  Related Activities:
 Lunch and snacks will be provided during the Hackathon; vegetarian options will be available. Breakfasts and dinners will be “on your own”, a per diem will be reimbursed for all meals not included as hackathon functions. Piesano is located within the Holiday Inn University Center, in addition there are a number of [other restaurants within the immediate vicinity of the hotel and the hackathon location](Area-Restaurants).
+
+[Word version of this information](https://www.idigbio.org/sites/default/files/workshop-images/ApiHackathon2015/logistics_am.doc)
