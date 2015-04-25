@@ -37,7 +37,7 @@ Lunch and snacks will be provided during the Hackathon; vegetarian options will 
 ### Technology
 Please bring a wireless-enabled laptop to the workshop. You must have administrative
 privileges on your laptop so that any needed software installs are possible. We will be using [GitHub](https://github.com/idigbio-api-hackathon/HackathonCentral) to
-track all hackathon materials. All presentations, reports and especially code are archived for future referral, and to allow participants to follow along and share information during the hackathon. For some of these activities, you will need to have GitHub client in your system (e.g., [for Macs](https://mac.github.com/) and [for Windows](https://windows.github.com/). We will also be using collaborative notes documents, with links
+track all hackathon materials. All presentations, reports and especially code are archived for future referral, and to allow participants to follow along and share information during the hackathon. For some of these activities, you will need to have GitHub client in your system (e.g., [for Macs](https://mac.github.com/) and [for Windows](https://windows.github.com/)). We will also be using collaborative notes documents, with links
 available through the wiki to “pool” their notes and comments for richer reading, and to record questions left unanswered that can be posed to developers and hackathon staff. This has turned out to be a great way for all of us to benefit from everyone else’s perceptions and highlights. If you have relevant materials, protocols, links, papers, or other documentation, please feel free to post them to the Wiki yourself.
 
 ### Contact for Questions or Problems :
