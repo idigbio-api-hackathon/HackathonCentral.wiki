@@ -1,6 +1,6 @@
 Tentative.
 
-| June 3, 2015 - Wednesday | Activity |
+| June&nbsp;3,&nbsp;2015&nbsp;-&nbsp;Wednesday | Activity |
 | ------------------------ | -------- |
 | 8:30am - 9:45am | Welcome and introductions |
 | 9:45am - 10:00am | |
