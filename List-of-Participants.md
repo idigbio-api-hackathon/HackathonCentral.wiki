@@ -36,7 +36,7 @@
 Teams:
 * I = Integration of iDigBio APIs with other projects, tools and services
 * V = Visualization and web development using iDigBio APIs
-* M = Media ingestion into iDigBio
-* R = Research Use Cases Using R
+* M = Media ingestion into iDigBio via APIs
+* R = Research Use Cases Using iDigBio query APIs in R
 
  *Remote Participants
