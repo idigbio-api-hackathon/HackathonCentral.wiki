@@ -31,7 +31,7 @@
 | [Ronny M. Leder](https://github.com/ronnymaikleder) | FLMNH | Morphometrics analysis | I |
 | [Scott Bates](thebateslab) | U. of Minnesota | Query MaCC and MiCC data in iDigBio to find taxonomic names in need of updates | I |
 | [Scott Chamberlain](https://github.com/sckott) | rOpenSci/UC Berkeley | Develop Ruby client, improve and integrate iDigBio R package with others | R |
-| Shaun Mahmood | AMNH | 3D image ingestion into iDigBio for AMNH data in iDigBio | M |
+| [Shaun Mahmood](https://github.com/ssmahmood) | AMNH | 3D image ingestion into iDigBio for AMNH data in iDigBio | M |
 | [Tianhong Song](https://github.com/swanskysong) | U. of California, Davis | Integration the Kurator framework for data quality improvements and annotations | M |
 
 Teams:
