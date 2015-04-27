@@ -1,3 +1,9 @@
+Teams:
+* I = Integration of iDigBio APIs with other projects, tools and services
+* V = Visualization and web development using iDigBio APIs
+* M = Media ingestion into iDigBio via APIs
+* R = Research Use Cases Using iDigBio query APIs in R
+
 | Name | Institution | Goals/Interests | Team |
 | ---- | ----------- | --------------- | ---- |
 | [Aimee Stewart](https://github.com/zzeppozz) | U. of Kansas Biodiversity Institute | Integrate iDigBio as a data source into the QGIS Lifemapper plugin. | I |
@@ -33,11 +39,5 @@
 | [Scott Chamberlain](https://github.com/sckott) | rOpenSci/UC Berkeley | Develop Ruby client, improve and integrate iDigBio R package with others | R |
 | [Shaun Mahmood](https://github.com/ssmahmood) | AMNH | 3D image ingestion into iDigBio for AMNH data in iDigBio | M |
 | [Tianhong Song](https://github.com/swanskysong) | U. of California, Davis | Integration the Kurator framework for data quality improvements and annotations | M |
-
-Teams:
-* I = Integration of iDigBio APIs with other projects, tools and services
-* V = Visualization and web development using iDigBio APIs
-* M = Media ingestion into iDigBio via APIs
-* R = Research Use Cases Using iDigBio query APIs in R
 
  *Remote Participants
