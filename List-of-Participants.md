@@ -1,4 +1,4 @@
-Teams:
+Tentative teams/themes:
 * I = Integration of iDigBio APIs with other projects, tools and services
 * V = Visualization and web development using iDigBio APIs
 * M = Media ingestion into iDigBio via APIs
