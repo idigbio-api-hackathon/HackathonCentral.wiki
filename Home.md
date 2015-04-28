@@ -25,6 +25,7 @@ List of important links to follow:
     * Search, Spatial Mapping, and Summary APIs
     * Examples of iDigBio API uses
     * General hackathon resources and process
+    * [http://idigbio.adobeconnect.com/p7o6pl2m7t5/](Pre-Hackathon Webinar Recording)
 * Hackathon:
     * Team Results Stub (copy for each team): 
         * Shared Notes
