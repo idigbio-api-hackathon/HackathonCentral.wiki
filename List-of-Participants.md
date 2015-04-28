@@ -14,7 +14,7 @@ Tentative teams/themes:
 | [Brian Franzone](https://github.com/Bouteloua) | Harvard U. Herbaria | Make use of iDigBio specimen data in my climate retrieval library | R |
 | [Caitlin Chapman](https://github.com/CatChapman) | Northern Arizona U. | Making use of iDigBio data in species distribution modeling tools | R |
 | [Charlotte Germain-Aubrey](https://github.com/charlottegermain) | FLMNH | Implement the ability to download the data from the iDigBio portal in CSV format | R |
-| Chris Neefus | U. of New Hampshire | Species distribution and composition over time and space. | V |
+| [Chris Neefus](https://github.com/ChrisNeefus) | U. of New Hampshire | Species distribution and composition over time and space. | V |
 | [Dan Stoner](https://github.com/danstoner) | UF-ACIS/[iDigBio](http://idigbio.org) | Media ingestion API use cases | M |
 | [Derek Masaki](https://github.com/dmasaki)* | USGS | Ecological modeling using R | R |
 | [Dmitry Mozzherin](https://github.com/dimus) | Marine Biological Laboratory | Ruby iDigBio client library for use by Global Names Architecture (GNA) | V |
