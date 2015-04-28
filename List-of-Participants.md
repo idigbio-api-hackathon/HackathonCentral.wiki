@@ -22,7 +22,7 @@ Tentative teams/themes:
 | [Francois Michonneau](https://github.com/fmichonneau) | FLMNH/[iDigBio](http://idigbio.org) | App to curate and analyze results of a search | R |
 | [Greg Traub](https://github.com/gete76) | UF-ACIS/[iDigBio](http://idigbio.org) | Javascript-based visualizations | V |
 | [Joel Ramirez](https://github.com/jlramirez) | The New York Botanical Garden | Making use of iDigBio data to study species interactions | R |
-| [Jon Lauters](https://github.com/jlauters) | Contact Developer | Tracking changes in specimen data and displaying differences | V |
+| [Jon Lauters](https://github.com/jlauters) | U. of Colorado | Tracking changes in specimen data and displaying differences | V |
 | [Jordan Biserkov](https://github.com/Biserkov)* | N/A | Integration of iDigBio and Global Names | I |
 | [Jorrit Poelen](https://github.com/jhpoelen) | globalbioticinteractions.org | Discover, extract and parse species interaction data from iDigBio APIs | IR |
 | [José Fortes](https://github.com/proffortes) | UF-ACIS/[iDigBio](http://idigbio.org) | Hackathon cheerleader | IVMR |
