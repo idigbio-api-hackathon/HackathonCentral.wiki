@@ -26,19 +26,7 @@ List of important links to follow:
     * Examples of iDigBio API uses
     * General hackathon resources and process
 * Hackathon:
-    * Team I: 
-        * Shared Notes
-        * Interim report
-        * Final report
-    * Team V:
-        * Shared Notes
-        * Interim report
-        * Final report
-    * Team M:
-        * Shared Notes
-        * Interim report
-        * Final report
-    * Team R:
+    * Team Results Stub (copy for each team): 
         * Shared Notes
         * Interim report
         * Final report
