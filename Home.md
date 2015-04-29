@@ -27,8 +27,8 @@ List of important links to follow:
         * Examples of iDigBio API uses, by Greg Traub
         * General hackathon resources and process, by Dan Stoner
     * Pre-Hackathon Webinar Recording:
-        * [AdobeConnect](http://idigbio.adobeconnect.com/p7o6pl2m7t5/)
-        * [Vimeo video]()
+        * as [AdobeConnect session](http://idigbio.adobeconnect.com/p7o6pl2m7t5/)
+        * as [Vimeo video](https://vimeo.com/126388360)
 * Hackathon:
     * Team Results Stub (copy for each team): 
         * Shared Notes
