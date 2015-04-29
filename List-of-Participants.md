@@ -27,7 +27,7 @@ Tentative teams/themes:
 | [Jorrit Poelen](https://github.com/jhpoelen) | globalbioticinteractions.org | Discover, extract and parse species interaction data from iDigBio APIs | IR |
 | [José Fortes](https://github.com/proffortes) | UF-ACIS/[iDigBio](http://idigbio.org) | Hackathon cheerleader | IVMR |
 | [Kevin Love](https://github.com/kevinlove) | [iDigBio](http://idigbio.org) |  |
-| [Matt Collins](https://github.com/mjcollin) | UF-ACIS/[iDigBio](http://idigbio.org) | iDigBio R client library |
+| [Matt Collins](https://github.com/mjcollin) | UF-ACIS/[iDigBio](http://idigbio.org) | iDigBio R client library | R |
 | [Matthew Clapham](https://github.com/mclapham)* | UC Santa Cruz | Link Paleobiology Database and own species webapp with iDigBio | I |
 | [Mike Trizna](https://github.com/miketrizna) | Smithsonian | Link iDigBio publishers information with GRBio | V |
 | [Nelson Rios](https://github.com/ichthyocoder) | Tulane U. | Locality service that takes georeferenced data from iDigBio into GEOLocate | I |
