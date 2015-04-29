@@ -8,7 +8,7 @@ Tentative teams/themes:
 | ---- | ----------- | --------------- | ---- |
 | [Aimee Stewart](https://github.com/zzeppozz) | U. of Kansas Biodiversity Institute | Integrate iDigBio as a data source into the QGIS Lifemapper plugin. | I |
 | [Alex Thompson](https://github.com/godfoder) | UF-ACIS/[iDigBio](http://idigbio.org) | Integration with other projects and advanced API needs | I |
-| [Andrea Matsunaga](https://github.com/ammatsun) | UF-ACIS/[iDigBio](http://idigbio.org) | Integration with other research projects | IVMR |
+| [Andréa Matsunaga](https://github.com/ammatsun) | UF-ACIS/[iDigBio](http://idigbio.org) | Integration with other research projects | IVMR |
 | [Ben Anhalt](https://github.com/specify) | U. of Kansas | Leveraging iDigBio APIs for ingestion (Specify -> iDigBio) of specimen data | M |
 | [Benjamin Brandt](https://github.com/bbrandt2) | Arizona State U. | Integration of iDigBio tools into Symbiota | M |
 | [Brian Franzone](https://github.com/Bouteloua) | Harvard U. Herbaria | Make use of iDigBio specimen data in my climate retrieval library | R |
