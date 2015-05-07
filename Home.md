@@ -30,6 +30,7 @@ List of important links to follow:
         * as [AdobeConnect session](http://idigbio.adobeconnect.com/p7o6pl2m7t5/), includes Q/A session
         * as [Vimeo video](https://vimeo.com/126388360), without Q/A
 * Hackathon:
+    * Remote participation: http://idigbio.adobeconnect.com/idigbioapi
     * Team I (Integration) Results:
         * [Shared Notes](https://docs.google.com/document/d/1s97Cy197Wpr1LQTTK6lSrDCVRotTyOeWkdDQiHeOsgg/edit)
         * Interim report [slides](https://docs.google.com/presentation/d/1XNizY88YzcWvr5asP5i0uGNHFpvzjrz-of3o3xZn7Ow/edit)
