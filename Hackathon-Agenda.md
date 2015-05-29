@@ -10,7 +10,7 @@ Tentative.
 | 8:30am - 9:45am | Welcome and introductions |
 | 9:45am - 10:00am | |
 | 10:00am - 10:15am | Morning coffee break provided |
-| 10:15am - 11:15am | Team goals setting:<br/>Pitch your idea, set your goal, choose a partner within the group |
+| 10:15am - 11:15am | Team goals setting:<br/>Pitch your idea, form groups, set your goals |
 | 11:15am - 12:00am | Report on team goals |
 | 12:00 - 1:00pm | Lunch provided |
 | 1:00pm - 3:00pm | Start Coding |
