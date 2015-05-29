@@ -3,7 +3,7 @@ Tentative.
 | June&nbsp;2,&nbsp;2015&nbsp;-&nbsp;Tuesday | Activity |
 | ------------------------ | -------- |
 | Various times | Travel day - look at [logistics](Logistics) to learn about shuttles |
-| 6:30pm | Dinner on your own, iDigBio will be at Piesanos Stone Fired Pizza (at Holiday Inn) |
+| 6:30pm | Dinner on your own, iDigBio will be at [Piesanos Stone Fired Pizza](http://www.piesanostogo.com/index.html) (at Holiday Inn) |
 | **June&nbsp;3,&nbsp;2015&nbsp;-&nbsp;Wednesday** |  |
 | 6:00am - 8:00am | Breakfast on your own |
 | 8:00am - 8:30am | Walk to 105 building, check-in |
