@@ -3,7 +3,7 @@ Tentative.
 | June&nbsp;2,&nbsp;2015&nbsp;-&nbsp;Tuesday | Activity |
 | ------------------------ | -------- |
 | Various times | Travel day - look at [logistics](Logistics) to learn about shuttles |
-| 6:30pm | Dinner on your own, iDigBio will be at [Piesanos Stone Fired Pizza](http://www.piesanostogo.com/index.html) (at Holiday Inn) |
+| 6:30pm | Dinner on your own, iDigBio will be at [Piesanos Stone Fired Pizza](http://www.piesanostogo.com/index.html) (at Holiday Inn) to meet-and-greet |
 | **June&nbsp;3,&nbsp;2015&nbsp;-&nbsp;Wednesday** |  |
 | 6:00am - 8:00am | Breakfast on your own |
 | 8:00am - 8:30am | Walk to 105 building, check-in |
@@ -27,7 +27,7 @@ Tentative.
 | 1:00pm - 3:00pm | Coding |
 | 3:00-3:15pm | Afternoon coffee break provided |
 | 3:15pm - 5:00pm | Coding |
-| 6:30pm | Meet at Holiday Inn lobby to go for (on your own) dinner as a group |
+| 6:30pm | Dinner on your own, we can go to a [restaurant](Area-Restaurants) as a group |
 | **June 5, 2015 - Friday** |
 | 6:00am - 8:15am | Breakfast on your own |
 | 8:15am - 8:30am | Walk to 105 building, setup |
@@ -39,5 +39,5 @@ Tentative.
 | 1:00pm - 3:00pm | Final product report (30 min per team) |
 | 3:00-3:15pm | Afternoon coffee break provided |
 | 3:15pm - 5:00pm | Try someone else's code, talk to other teams, write blogs, make sure code has been committed |
-| 6:30pm | Meet at Holiday Inn lobby to go for (on your own) dinner as a group |
+| 6:30pm | Dinner on your own, we can go to a [restaurant](Area-Restaurants) as a group |
 
