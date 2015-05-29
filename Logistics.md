@@ -36,7 +36,7 @@ Lunch and snacks will be provided during the Hackathon; vegetarian options will 
 
 Piesano's is located within the Holiday Inn University Center, in addition there are a number of [other restaurants within the immediate vicinity of the hotel and the hackathon location](Area-Restaurants).
 
-Leonardo's 706 (Wednesday dinner provided by iDigBio) is located East of the Holiday Inn, about a 5 - 10 minute walk, at [706 West University Ave](https://www.google.com/maps/dir/29.668907,-82.362356/706+W+University+Ave+Gainesville,+FL+32601/@29.660512,-82.3655762,14z/data=!3m1!4b1!4m13!1m4!3m3!1s0x88e8a38f1f438195:0xfc46d38dcffd0421!2s706+W+University+Ave,+Gainesville,+FL+32601!3b1!4m7!1m0!1m5!1m1!1s0x88e8a38f1f438195:0xfc46d38dcffd0421!2m2!1d-82.3319115!2d29.6525281).
+Leonardo's 706 (Wednesday dinner provided by iDigBio) is located East of the Holiday Inn, about a 5 - 10 minute walk, at [706 West University Ave](https://www.google.com/maps/place/706+W+University+Ave,+Gainesville,+FL+32601/@29.6525281,-82.3319115,17z/data=!3m1!4b1!4m2!3m1!1s0x88e8a38f1f438195:0xfc46d38dcffd0421).
 
 ### Technology
 Please bring a wireless-enabled laptop to the workshop. You must have administrative
