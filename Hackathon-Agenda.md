@@ -1,5 +1,3 @@
-Tentative.
-
 | June&nbsp;2,&nbsp;2015&nbsp;-&nbsp;Tuesday | Activity |
 | ------------------------ | -------- |
 | Various times | Travel day - look at [logistics](Logistics) to learn about shuttles |
