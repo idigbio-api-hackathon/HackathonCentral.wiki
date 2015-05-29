@@ -16,7 +16,7 @@ Tentative.
 | 1:00pm - 3:00pm | Start Coding |
 | 3:00-3:15pm | Afternoon coffee break provided |
 | 3:15pm - 5:00pm | More coding |
-| 6:30pm | iDigBio-sponsored dinner at 706 |
+| 6:30pm | iDigBio-sponsored dinner at Leonardo's 706 |
 | **June 4, 2015 - Thursday** |
 | 6:00am - 8:15am | Breakfast on your own |
 | 8:15am - 8:30am | Walk to 105 building, setup |
