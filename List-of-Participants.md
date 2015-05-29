@@ -1,10 +1,10 @@
-Tentative teams/themes:
+Tentative teams/themes/area:
 * I = Integration of iDigBio APIs with other projects, tools and services
 * V = Visualization and web development using iDigBio APIs
 * M = Media ingestion into iDigBio via APIs
 * R = Research Use Cases Using iDigBio query APIs
 
-| Name | Institution | Goals/Interests | Team |
+| Name | Institution | Goals/Interests | Area |
 | ---- | ----------- | --------------- | ---- |
 | [Aimee Stewart](https://github.com/zzeppozz) | U. of Kansas Biodiversity Institute | Integrate iDigBio as a data source into the QGIS Lifemapper plugin. | I |
 | [Alex Thompson](https://github.com/godfoder) | UF-ACIS/[iDigBio](http://idigbio.org) | Integration with other projects and advanced API needs | I |
