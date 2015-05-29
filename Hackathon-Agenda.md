@@ -7,12 +7,11 @@ Tentative.
 | **June&nbsp;3,&nbsp;2015&nbsp;-&nbsp;Wednesday** |  |
 | 6:00am - 8:00am | Breakfast on your own |
 | 8:00am - 8:30am | Walk to 105 building, check-in |
-| 8:30am - 9:45am | Welcome and introductions |
-| 9:45am - 10:00am | |
+| 8:30am - 9:30am | Welcome and introductions |
+| 9:30am - 10:00am | Q/A, and team goal setting: Pitch your idea, form groups, set your goals |
 | 10:00am - 10:15am | Morning coffee break provided |
-| 10:15am - 11:15am | Team goals setting:<br/>Pitch your idea, form groups, set your goals |
-| 11:15am - 12:00am | Report on team goals |
-| 12:00 - 1:00pm | Lunch provided |
+| 10:15am - noon | Q/A, and team goal setting: Pitch your idea, form groups, set your goals (continuation) |
+| noon - 1:00pm | Working lunch provided |
 | 1:00pm - 3:00pm | Start Coding |
 | 3:00-3:15pm | Afternoon coffee break provided |
 | 3:15pm - 5:00pm | More coding |
@@ -23,8 +22,8 @@ Tentative.
 | 8:30am - 9:15am | Brief reports on progress (10 min per team) |
 | 9:15am - 10:00am | Back to coding |
 | 10:00am - 10:15am | Morning coffee break provided |
-| 10:15am - 12:00am | Coding |
-| 12:00 - 1:00pm | Lunch provided |
+| 10:15am - noon | Coding |
+| noon - 1:00pm | Lunch provided |
 | 1:00pm - 3:00pm | Coding |
 | 3:00-3:15pm | Afternoon coffee break provided |
 | 3:15pm - 5:00pm | Coding |
@@ -34,8 +33,9 @@ Tentative.
 | 8:15am - 8:30am | Walk to 105 building, setup |
 | 8:30am - 10:00am | Coding |
 | 10:00am - 10:15am | Morning coffee break |
-| 10:15am - 12:00am | Start giving the last touches to your code |
-| 12:00 - 1:00pm | Lunch provided |
+| 10:15am - noon | Start giving the last touches to your code |
+| noon - 12:45pm | Lunch provided |
+| 12:45pm - 1:00pm | Smithsonian's presentation |
 | 1:00pm - 3:00pm | Final product report (30 min per team) |
 | 3:00-3:15pm | Afternoon coffee break provided |
 | 3:15pm - 5:00pm | Try someone else's code, talk to other teams, write blogs, make sure code has been committed |
