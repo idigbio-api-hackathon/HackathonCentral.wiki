@@ -28,7 +28,7 @@ Tentative.
 | 1:00pm - 3:00pm | Coding |
 | 3:00-3:15pm | Afternoon coffee break provided |
 | 3:15pm - 5:00pm | Coding |
-| 6:30pm | Meet at Holiday Inn lobby to go for (own your own) dinner as a group |
+| 6:30pm | Meet at Holiday Inn lobby to go for (on your own) dinner as a group |
 | **June 5, 2015 - Friday** |
 | 6:00am - 8:15am | Breakfast on your own |
 | 8:15am - 8:30am | Walk to 105 building, setup |
@@ -39,5 +39,5 @@ Tentative.
 | 1:00pm - 3:00pm | Final product report (30 min per team) |
 | 3:00-3:15pm | Afternoon coffee break provided |
 | 3:15pm - 5:00pm | Try someone else's code, talk to other teams, write blogs, make sure code has been committed |
-| 6:30pm | Meet at Holiday Inn lobby to go for (own your own) dinner as a group |
+| 6:30pm | Meet at Holiday Inn lobby to go for (on your own) dinner as a group |
 
