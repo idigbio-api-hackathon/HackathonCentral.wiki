@@ -21,7 +21,8 @@
 | 9:15am - 10:00am | Back to coding |
 | 10:00am - 10:15am | Morning coffee break provided* |
 | 10:15am - noon | Coding |
-| noon - 1:00pm | Lunch provided |
+| noon - 12:45pm | Lunch provided |
+| 12:45pm - 1:00pm | Smithsonian's presentation |
 | 1:00pm - 3:00pm | Coding |
 | 3:00-3:15pm | Afternoon coffee break provided* |
 | 3:15pm - 5:00pm | Coding |
@@ -32,8 +33,7 @@
 | 8:30am - 10:00am | Coding |
 | 10:00am - 10:15am | Morning coffee break* |
 | 10:15am - noon | Start giving the last touches to your code |
-| noon - 12:45pm | Lunch provided |
-| 12:45pm - 1:00pm | Smithsonian's presentation |
+| noon - 1:00pm | Lunch provided |
 | 1:00pm - 3:00pm | Final product report (30 min per team) |
 | 3:00-3:15pm | Afternoon coffee break provided* |
 | 3:15pm - 5:00pm | Try someone else's code, talk to other teams, write blogs, make sure code has been committed |
