@@ -25,7 +25,7 @@ Tentative teams/themes/area:
 | [Joel Ramirez](https://github.com/jlramirez) | The New York Botanical Garden | Making use of iDigBio data to study species interactions | R |
 | [Jon Lauters](https://github.com/jlauters) | U. of Colorado | Tracking changes in specimen data and displaying differences | V |
 | [Jordan Biserkov](https://github.com/Biserkov)* | N/A | Integration of iDigBio and Global Names | I |
-| [Jorrit Poelen](https://github.com/jhpoelen) | globalbioticinteractions.org | Discover, extract and parse species interaction data from iDigBio APIs | IR |
+| [Jorrit Poelen](https://github.com/jhpoelen) | http://globalbioticinteractions.org | Discover, extract and parse species interaction data from iDigBio APIs | IR |
 | [José Fortes](https://github.com/proffortes) | UF-ACIS/[iDigBio](http://idigbio.org) | Hackathon cheerleader | IVMR |
 | [Kevin Love](https://github.com/kevinlove) | [iDigBio](http://idigbio.org) |  |
 | [Kyuho Jeong](https://github.com/kyuhojeong) | UF-ACIS/[iDigBio](http://idigbio.org) | Improve media ingestion appliance | M |
