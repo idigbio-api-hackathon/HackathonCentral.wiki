@@ -16,6 +16,7 @@
 | 6:30pm | iDigBio-sponsored dinner at [Leonardo's 706](http://leonardosgainesville.com/info.html#six) |
 | **June 4, 2015 - Thursday** |
 | 6:00am - 8:15am | Breakfast on your own |
+| 6:45am - 7:45am | (Optional) Social run through UF campus led by Matt Collins and Dan Stoner. Meet in  Holiday Inn lobby, depart 6:45am sharp. Conversational pace, options for 2.5 or 5 miles. |
 | 8:15am - 8:30am | Walk to 105 building, setup |
 | 8:30am - 9:15am | Brief reports on progress (10 min per team) |
 | 9:15am - 10:00am | Back to coding |
