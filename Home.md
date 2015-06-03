@@ -29,7 +29,7 @@ List of important links to follow:
     * Pre-Hackathon Webinar Recording:
         * as [AdobeConnect session](http://idigbio.adobeconnect.com/p7o6pl2m7t5/), includes Q/A session
         * as [Vimeo video](https://vimeo.com/126388360), without Q/A
-* Hackathon:
+* Hackathon (twitter [#idigbioapi](https://twitter.com/search?q=%23idigbioapi&src=typd)):
     * Remote participation: http://idigbio.adobeconnect.com/idigbioapi
         * If you find issues with remote participation, please contact Andrea (ammatsun@ufl.edu)
     * Area I (Integration) Results:
