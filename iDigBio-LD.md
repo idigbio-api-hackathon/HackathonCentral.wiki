@@ -1,4 +1,6 @@
-The goal of this project is to enrich or link existing iDigBio specimen records to external taxonomies, ontologies or vocabularies. The result allows to answer requests like:
+The goal of this project is prototype an automated workflow to enrich or link *all* existing iDigBio specimen records to external taxonomies, ontologies or vocabularies. 
+
+The result allows to answer requests like:
 
 Give me all iDigBio records that corresponds to a fungal taxon with MycoBank 123.
 
@@ -8,7 +10,16 @@ Give me all iDigBio records that contains outdates names.
 
 Give me all records that might describe a species interaction.
 
-
-Sequence Diagram
-
+##Sequence Diagram
 [![sequence diagam](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgaURpZ0JpbyBMaW5raW5nIFdvcmtmbG93CgoAEwctPkFyY2hpdmUgUHJvY2Vzc29yOiBkYXJ3aW4gY29yZSBhABkGCgAWES0-TmFtZSBOb3JtYWxpemVyOiAKAA0ZR1VJRDoAChVHbG9iYWwgTmFtZXMADBZNeWNvQmFuawAqFgCBQAhMRDoKCldlYiBBcHAABw9Vc2VyLT4AFQc6IGdldCBmdW5nYWwgcmVjb3Jkczo&s=default)](http://www.websequencediagrams.com/?lz=dGl0bGUgaURpZ0JpbyBMaW5raW5nIFdvcmtmbG93CgoAEwctPkFyY2hpdmUgUHJvY2Vzc29yOiBkYXJ3aW4gY29yZSBhABkGCgAWES0-TmFtZSBOb3JtYWxpemVyOiAKAA0ZR1VJRDoAChVHbG9iYWwgTmFtZXMADBZNeWNvQmFuawAqFgCBQAhMRDoKCldlYiBBcHAABw9Vc2VyLT4AFQc6IGdldCBmdW5nYWwgcmVjb3Jkczo&s=default)
+
+##Components
+ Component | Name | Status 
+ --- | --- | ---
+ Archive Processor | Jorrit | 
+ Name Normalizer | Dima |
+ GUID Generator | Dima |
+ Global Names Resolver | Dima | 
+ MycoBank Resolver | Scott | 
+ iDigBio LD | ? | 
+ iDigBio Web App | John |  
