@@ -36,6 +36,7 @@ List of important links to follow:
         * [Shared Notes](https://docs.google.com/document/d/1s97Cy197Wpr1LQTTK6lSrDCVRotTyOeWkdDQiHeOsgg/edit)
         * Interim report [slides](https://docs.google.com/presentation/d/1XNizY88YzcWvr5asP5i0uGNHFpvzjrz-of3o3xZn7Ow/edit)
         * Final report [slides](https://docs.google.com/presentation/d/1yoKVLZT5euinB6vUKxu7kM-PHB1oktt6hagTjDNDAis/edit)
+        * [[iDigBio-LD]] - wiki page on integrating iDigBio archive with globalnames, mylobank, and more.
     * Area V (Visualization) Results:
         * [Shared Notes](https://docs.google.com/document/d/1X9wIs4DVXsbDUfye7Ph_gVniNJPVldvNMW9cawZSnV8/edit)
         * Interim report [slides](https://docs.google.com/presentation/d/1S2I6vxl8yViOG3Zg9c5k8suNcLaZEO-Bv2F3hEH1qW4/edit)
