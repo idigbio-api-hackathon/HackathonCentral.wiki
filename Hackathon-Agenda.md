@@ -6,7 +6,7 @@
 | 6:00am - 8:00am | Breakfast on your own |
 | 8:00am - 8:30am | Walk to 105 building, check-in |
 | 8:30am - 9:30am | Welcome and introductions |
-| 9:30am - 10:00am | Q/A, and team goal setting: Pitch your idea, form groups, set your goals |
+| 9:30am - 10:00am | Q/A, and team goal setting: Pitch your idea, form groups, set your goals <br/>[Pitches](https://docs.google.com/document/d/1ushqk5r5llQVVEcYNhOehiVIVHZG51vbG-Yau1L1oHY/edit?usp=sharing)|
 | 10:00am - 10:15am | Morning coffee break provided* |
 | 10:15am - noon | Q/A, and team goal setting: Pitch your idea, form groups, set your goals (continuation) |
 | noon - 1:00pm | Working lunch provided |
