@@ -26,3 +26,16 @@ Give me all records that might describe a species interaction.
 
 ## Technologies
 Python, Node.js, Apache Spark or similar.
+
+## Pseudo code for processors
+
+```python
+
+def process(Dict: specimenRecord):  
+  var enrichedRecord = specimenRecord.copy()
+  
+  # do something like
+  enrichedRecord.update({"some term id": "some value"})
+  return enrichedDictionary;
+
+```
