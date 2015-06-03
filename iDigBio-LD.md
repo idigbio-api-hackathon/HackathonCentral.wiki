@@ -22,12 +22,14 @@ Give me all records that might describe a species interaction.
  Global Names Resolver | Dima | 
  MycoBank Resolver | Scott | 
  iDigBio LD | ? | 
- iDigBio Web App | John |  
+ iDigBio LD Web App | John |  
 
 ## Technologies
 Python, Node.js, Apache Spark or similar.
 
 ## Pseudo code for processors
+
+Something like:
 
 ```python
 
@@ -35,7 +37,8 @@ def process(Dict: specimenRecord):
   var enrichedRecord = specimenRecord.copy()
   
   # do something like
-  enrichedRecord.update({"some term id": "some value"})
+  var someName = specimenRcord.get("dwc:scientificName")
+  enrichedRecord.update({"external:id": lookup(someName)})
   return enrichedDictionary;
 
 ```
