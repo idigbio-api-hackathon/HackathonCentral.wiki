@@ -32,6 +32,7 @@ List of important links to follow:
 * Hackathon (twitter [#idigbioapi](https://twitter.com/search?q=%23idigbioapi&src=typd)):
     * Remote participation: http://idigbio.adobeconnect.com/idigbioapi
         * If you find issues with remote participation, please contact Andrea (ammatsun@ufl.edu)
+    * [Idea Pitches](https://docs.google.com/document/d/1ushqk5r5llQVVEcYNhOehiVIVHZG51vbG-Yau1L1oHY/edit?usp=sharing)
     * Area I (Integration) Results:
         * [Shared Notes](https://docs.google.com/document/d/1s97Cy197Wpr1LQTTK6lSrDCVRotTyOeWkdDQiHeOsgg/edit)
         * Interim report [slides](https://docs.google.com/presentation/d/1XNizY88YzcWvr5asP5i0uGNHFpvzjrz-of3o3xZn7Ow/edit)
