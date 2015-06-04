@@ -42,3 +42,14 @@ def process(Dict: specimenRecord):
   return enrichedDictionary;
 
 ```
+
+### UUID version 5
+
+We create UUID v5 out of scientific name strings and use them as identifiers of these strings.
+
+[UUID v5 blog post][uuid_blog]
+
+[UUID v5 examples][uuid_examples]
+
+[uuid_blog]: http://globalnamesarchitecture.github.io/gna/uuid/2015/05/31/gn-uuid-0-5-0.html
+[uuid_examples]: https://github.com/GlobalNamesArchitecture/gn_uuid_examples
