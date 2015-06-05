@@ -68,6 +68,7 @@ GenBank | 9a7d8ad8-60ec-48a0-9b36-a9cc0cf0b223 | http://www.ncbi.nlm.nih.gov/nuc
 ### GenBank Accession extraction
 
 Here is the Regular Expression for extracting GB Accession numbers:
+
 `[a-zA-Z]{1,2}\-?_?\d{5,6}`
 
 | iDigBio UUID | dwc:associatedSequences field | Extracted Accessions | NCBI Search Link |
