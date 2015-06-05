@@ -61,4 +61,4 @@ source | UUID | URL
 GlobalNames | XXX | YYY
 GBIF | 1 | http://www.gbif.org/species/1
 GBIF Image | 1 | XXX
-iDigBio | 00f8efa0-75ee-45c1-a88d-8a853705c6dd | XXX
+iDigBio | 00f8efa0-75ee-45c1-a88d-8a853705c6dd | http://beta-search.idigbio.org/v2/view/records/00f8efa0-75ee-45c1-a88d-8a853705c6dd
