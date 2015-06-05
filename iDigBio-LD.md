@@ -53,3 +53,12 @@ We create UUID v5 out of scientific name strings and use them as identifiers of 
 
 [uuid_blog]: http://globalnamesarchitecture.github.io/gna/uuid/2015/05/31/gn-uuid-0-5-0.html
 [uuid_examples]: https://github.com/GlobalNamesArchitecture/gn_uuid_examples
+
+## UUID and URLS
+
+source | UUID | URL
+--- | --- | ---
+GlobalNames | XXX | YYY
+GBIF | 1 | http://www.gbif.org/species/1
+GBIF Image | 1 | XXX
+iDigBio | 00f8efa0-75ee-45c1-a88d-8a853705c6dd | XXX
