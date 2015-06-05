@@ -63,6 +63,7 @@ GlobalNames | 813583ad-c364-5c15-b01a-43eaa1446fee | http://gni.globalnames.org/
 GBIF | 215 | http://www.gbif.org/species/215
 GBIF Image | GBIF:215 | http://api.globalbioticinteractions.org/images/GBIF:215
 iDigBio | 00f8efa0-75ee-45c1-a88d-8a853705c6dd | http://beta-search.idigbio.org/v2/view/records/00f8efa0-75ee-45c1-a88d-8a853705c6dd
+GenBank | 9a7d8ad8-60ec-48a0-9b36-a9cc0cf0b223 | http://www.ncbi.nlm.nih.gov/nuccore/?term=AY803322+OR+AV50248+OR+HM583371
 
 
 ## Files
