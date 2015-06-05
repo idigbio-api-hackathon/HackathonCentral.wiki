@@ -68,8 +68,8 @@ GenBank | 9a7d8ad8-60ec-48a0-9b36-a9cc0cf0b223 | http://www.ncbi.nlm.nih.gov/nuc
 ### GenBank Accession extraction from associatedSequences field
 | iDigBio UUID | dwc:associatedSequences field | Extracted Accessions | NCBI Search Link |
 |--------------------------------------|---------------------------------------------------------------------------------------------|----------------------|----------------------------------------------------------------|
-| 4c5f122d-4686-4514-bf94-c38ecb4e98ab | GenBank FJ266907 (cytb) GenBank FJ267193 (ND4) | FJ266907|FJ267193 | http://www.ncbi.nlm.nih.gov/nuccore/?term=FJ266907+OR+FJ267193 |
-| 4d4b08ca-a552-481b-b3c4-7819548880eb | http://www.ncbi.nlm.nih.gov/nuccore/AF285919 ; http://www.ncbi.nlm.nih.gov/nuccore/AF285941 | AF285919|AF285941 | http://www.ncbi.nlm.nih.gov/nuccore/?term=AF285919+OR+AF285941 |
+| 4c5f122d-4686-4514-bf94-c38ecb4e98ab | GenBank FJ266907 (cytb) GenBank FJ267193 (ND4) | FJ266907\|FJ267193 | http://www.ncbi.nlm.nih.gov/nuccore/?term=FJ266907+OR+FJ267193 |
+| 4d4b08ca-a552-481b-b3c4-7819548880eb | http://www.ncbi.nlm.nih.gov/nuccore/AF285919 ; http://www.ncbi.nlm.nih.gov/nuccore/AF285941 | AF285919\|AF285941 | http://www.ncbi.nlm.nih.gov/nuccore/?term=AF285919+OR+AF285941 |
 | 0b089c97-e451-4f0d-a8ea-940582096f38 | ,      ,      ,      ,      ,      ,      , | null | null |
 
 ## Files
