@@ -67,6 +67,8 @@ iDigBio | 00f8efa0-75ee-45c1-a88d-8a853705c6dd | http://beta-search.idigbio.org/
 
 ## Files
 
+[iDigBio archive][idig_zip]
 [Crossmap of iDigBio with GBIF][idig_gbif]
 
+[idig_zip]: https://s.idigbio.org/idigbio-static-downloads/idigbio.zip
 [idig_gbif]: https://www.dropbox.com/s/yia2jl6t0gvz9rl/idigbio_gbif.csv?dl=0
