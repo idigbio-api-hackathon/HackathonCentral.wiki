@@ -65,7 +65,11 @@ GBIF Image | GBIF:215 | http://api.globalbioticinteractions.org/images/GBIF:215
 iDigBio | 00f8efa0-75ee-45c1-a88d-8a853705c6dd | http://beta-search.idigbio.org/v2/view/records/00f8efa0-75ee-45c1-a88d-8a853705c6dd
 GenBank | 9a7d8ad8-60ec-48a0-9b36-a9cc0cf0b223 | http://www.ncbi.nlm.nih.gov/nuccore/?term=AY803322+OR+AV50248+OR+HM583371
 
-### GenBank Accession extraction from associatedSequences field
+### GenBank Accession extraction
+
+Here is the Regular Expression for extracting GB Accession numbers:
+`[a-zA-Z]{1,2}\-?_?\d{5,6}`
+
 | iDigBio UUID | dwc:associatedSequences field | Extracted Accessions | NCBI Search Link |
 |--------------------------------------|---------------------------------------------------------------------------------------------|----------------------|----------------------------------------------------------------|
 | 4c5f122d-4686-4514-bf94-c38ecb4e98ab | GenBank FJ266907 (cytb) GenBank FJ267193 (ND4) | FJ266907\|FJ267193 | http://www.ncbi.nlm.nih.gov/nuccore/?term=FJ266907+OR+FJ267193 |
