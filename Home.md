@@ -35,18 +35,14 @@ List of important links to follow:
     * [Idea Pitches](https://docs.google.com/document/d/1ushqk5r5llQVVEcYNhOehiVIVHZG51vbG-Yau1L1oHY/edit?usp=sharing)
     * Area I (Integration) Results:
         * [Shared Notes](https://docs.google.com/document/d/1s97Cy197Wpr1LQTTK6lSrDCVRotTyOeWkdDQiHeOsgg/edit)
-        * Interim report [slides](https://docs.google.com/presentation/d/1XNizY88YzcWvr5asP5i0uGNHFpvzjrz-of3o3xZn7Ow/edit)
-        * Final report [slides](https://docs.google.com/presentation/d/1yoKVLZT5euinB6vUKxu7kM-PHB1oktt6hagTjDNDAis/edit)
+        * [Final report blog](https://www.idigbio.org/content/idigbio-api-hackathon-integration-group-report)
         * [[iDigBio-LD]] - wiki page on integrating iDigBio archive with globalnames, mylobank, and more.
     * Area V (Visualization) Results:
         * [Shared Notes](https://docs.google.com/document/d/1X9wIs4DVXsbDUfye7Ph_gVniNJPVldvNMW9cawZSnV8/edit)
-        * Interim report [slides](https://docs.google.com/presentation/d/1S2I6vxl8yViOG3Zg9c5k8suNcLaZEO-Bv2F3hEH1qW4/edit)
-        * Final report [slides](https://docs.google.com/presentation/d/1aQ2Xm-hGi-wazUSkJ7v6HwRVLW6f1O4-bq8hCdqkGDk/edit)
+        * [Final report blog](https://www.idigbio.org/content/idigbio-api-hackathon-visualization-group-report)
     * Area M (Media Ingestion) Results:
         * [Shared Notes](https://docs.google.com/document/d/11oghuM8R5SgP2aBWFnEvA4sOjfs3Le7ujGJ2QDECODs/edit)
-        * Interim report [slides](https://docs.google.com/presentation/d/1k6NOu46WJZPJjezrJoZAYUHUqn5VS3GEBJnD3rezrVc/edit)
-        * Final report [slides](https://docs.google.com/presentation/d/1ZLdtJRa2HSGO0Mlgv-mTe6MZL5OQxNRdeYMRqTxnxYc/edit)
+        * [Final report blog](https://www.idigbio.org/content/idigbio-api-hackathon-media-ingestion-group-report)
     * Area R (Research) Results:
         * [Shared Notes](https://docs.google.com/document/d/1Z2vqgmI0ggJ75e3dkT9iqpmleYuou77xD3h6jZ6H6l8/edit)
-        * Interim report [slides](https://docs.google.com/presentation/d/1MhArXFdaGX1TPA-NSBYuzDI_5CLkSsYnENO10nG-bpM/edit)
         * Final report [slides](https://docs.google.com/presentation/d/1TT1VrxCLhAG5TEJq3OhITekqQykxTZNn2m2wzFoX4b4/edit)
