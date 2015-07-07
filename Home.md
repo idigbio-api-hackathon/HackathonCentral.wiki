@@ -46,3 +46,4 @@ List of important links to follow:
     * Area R (Research) Results:
         * [Shared Notes](https://docs.google.com/document/d/1Z2vqgmI0ggJ75e3dkT9iqpmleYuou77xD3h6jZ6H6l8/edit)
         * Final report [slides](https://docs.google.com/presentation/d/1TT1VrxCLhAG5TEJq3OhITekqQykxTZNn2m2wzFoX4b4/edit)
+        * [Final report blog](https://www.idigbio.org/content/idigbio-api-hackathon-research-group-report)
